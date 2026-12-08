@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Practice Arena | Mathematics Practice Website</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand-area">
+      <span class="brand-title">MathPulse Arithmetic Studio</span>
+      <span class="brand-sub">MITS Gwalior | Web Technology Lab (34261107)</span>
+    </div>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <a href="index.html">Home</a>
+      <a href="practice.html" class="active">Practice Arena</a>
+      <a href="progress.html">Score &amp; Progress</a>
+      <a href="resources.html">Formulas &amp; XML</a>
+      <a href="feedback.html">Feedback</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>Arithmetic Practice Arena</h1>
+      <p>Select your difficulty level and operation filter, then solve the random question below.</p>
+
+      <div class="controls-bar" style="margin-top: 1rem;">
+        <div>
+          <label for="difficultySelect">Difficulty:</label>
+          <select id="difficultySelect">
+            <option value="easy">Easy (10 pts)</option>
+            <option value="medium">Medium (20 pts)</option>
+            <option value="hard">Hard (30 pts)</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="operationFilter">Operation:</label>
+          <select id="operationFilter">
+            <option value="all">All Allowed Operations</option>
+            <option value="+">Addition (+)</option>
+            <option value="-">Subtraction (−)</option>
+            <option value="*">Multiplication (×)</option>
+            <option value="/">Division (÷)</option>
+          </select>
+        </div>
+
+        <div>
+          <button type="button" id="newQuestionBtn" class="btn btn-secondary">Skip / New Question</button>
+          <button type="button" id="resetSessionBtn" class="btn btn-danger">Reset Score</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-strip" aria-label="Live Scoreboard">
+      <div class="stat-pill">Total Score<span id="scoreDisplay">0</span></div>
+      <div class="stat-pill">Correct / Attempted<span id="ratioDisplay">0 / 0</span></div>
+      <div class="stat-pill">Accuracy<span id="accuracyDisplay">0%</span></div>
+      <div class="stat-pill">Current Streak<span id="streakDisplay">0</span></div>
+    </section>
+
+    <section class="card">
+      <h2>Solve the Expression</h2>
+      <div id="questionBox" class="question-display">Loading...</div>
+
+      <form id="answerForm" class="inline-form" novalidate>
+        <label for="answerInput">Your Answer:</label>
+        <input type="text" id="answerInput" name="answerInput" placeholder="Enter integer answer" autocomplete="off" />
+        <button type="submit" class="btn">Check Answer</button>
+      </form>
+
+      <p id="validationError" class="error-msg" role="alert"></p>
+      <div id="feedbackBanner" class="feedback-banner"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Submitted by: Saurav Kumar | Enrolment No.: BTTC2601121 | B.Tech CST Sec-B (I Year, I Sem)</p>
+  </footer>
+
+  <script src="js/practice.js"></script>
+</body>
+</html>

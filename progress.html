@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Score &amp; Progress | Mathematics Practice Website</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand-area">
+      <span class="brand-title">MathPulse Arithmetic Studio</span>
+      <span class="brand-sub">MITS Gwalior | Web Technology Lab (34261107)</span>
+    </div>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <a href="index.html">Home</a>
+      <a href="practice.html">Practice Arena</a>
+      <a href="progress.html" class="active">Score &amp; Progress</a>
+      <a href="resources.html">Formulas &amp; XML</a>
+      <a href="feedback.html">Feedback</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="controls-bar">
+        <div>
+          <h1>Your Practice Score &amp; Attempt Log</h1>
+          <p>Review your cumulative score, accuracy metrics, and recent question history.</p>
+        </div>
+        <button type="button" id="clearHistoryBtn" class="btn btn-danger">Clear Saved History</button>
+      </div>
+
+      <div class="stats-strip" style="margin-top: 1.25rem;">
+        <div class="stat-pill">Saved Score<span id="savedScore">0</span></div>
+        <div class="stat-pill">Questions Solved<span id="savedSolved">0</span></div>
+        <div class="stat-pill">Overall Accuracy<span id="savedAccuracy">0%</span></div>
+        <div class="stat-pill">Best Streak<span id="savedBestStreak">0</span></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Recent Question Attempts</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Difficulty</th>
+            <th>Question</th>
+            <th>Your Answer</th>
+            <th>Correct Answer</th>
+            <th>Result</th>
+          </tr>
+        </thead>
+        <tbody id="historyTableBody">
+          <tr>
+            <td colspan="6">No attempts recorded yet. Visit the Practice Arena to begin!</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Submitted by: Saurav Kumar | Enrolment No.: BTTC2601121 | B.Tech CST Sec-B (I Year, I Sem)</p>
+  </footer>
+
+  <script src="js/progress.js"></script>
+</body>
+</html>

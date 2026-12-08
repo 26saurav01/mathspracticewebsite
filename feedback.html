@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feedback | Mathematics Practice Website</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand-area">
+      <span class="brand-title">MathPulse Arithmetic Studio</span>
+      <span class="brand-sub">MITS Gwalior | Web Technology Lab (34261107)</span>
+    </div>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <a href="index.html">Home</a>
+      <a href="practice.html">Practice Arena</a>
+      <a href="progress.html">Score &amp; Progress</a>
+      <a href="resources.html">Formulas &amp; XML</a>
+      <a href="feedback.html" class="active">Feedback</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>Student Feedback &amp; Topic Request</h1>
+      <p>Have a suggestion for new arithmetic drills or difficulty modes? Submit the validated form below.</p>
+
+      <form id="feedbackForm" style="margin-top: 1rem;" novalidate>
+        <div class="form-group">
+          <label for="studentName">Full Name *</label>
+          <input type="text" id="studentName" name="studentName" placeholder="e.g., Saurav Kumar" />
+          <span id="nameError" class="error-msg"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="enrolmentInput">Enrolment Number *</label>
+          <input type="text" id="enrolmentInput" name="enrolmentInput" placeholder="e.g., BTTC2601121" />
+          <span id="enrolError" class="error-msg"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="emailInput">Email Address *</label>
+          <input type="email" id="emailInput" name="emailInput" placeholder="student@mitsgwl.ac.in" />
+          <span id="emailError" class="error-msg"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="preferredLevel">Preferred Practice Mode *</label>
+          <select id="preferredLevel" name="preferredLevel">
+            <option value="">-- Select a Difficulty Level --</option>
+            <option value="Easy">Easy</option>
+            <option value="Medium">Medium</option>
+            <option value="Hard">Hard</option>
+          </select>
+          <span id="levelError" class="error-msg"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="commentsInput">Feedback / Feature Suggestion (min 10 characters) *</label>
+          <textarea id="commentsInput" name="commentsInput" rows="4" placeholder="Write your feedback here..."></textarea>
+          <span id="commentsError" class="error-msg"></span>
+        </div>
+
+        <button type="submit" class="btn">Submit Feedback</button>
+      </form>
+
+      <div id="formSuccessBanner" class="feedback-banner"></div>
+    </section>
+
+    <section class="card">
+      <h2>Submitted Feedback Entries</h2>
+      <ul id="feedbackList">
+        <li>No feedback submitted in this browser session yet.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Submitted by: Saurav Kumar | Enrolment No.: BTTC2601121 | B.Tech CST Sec-B (I Year, I Sem)</p>
+  </footer>
+
+  <script src="js/feedback.js"></script>
+</body>
+</html>

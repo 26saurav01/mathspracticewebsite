@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mathPracticeSystem course="Web Technology Lab" code="34261107">
+  <student>
+    <name>Saurav Kumar</name>
+    <enrolmentNo>BTTC2601121</enrolmentNo>
+    <section>B</section>
+    <institute>Madhav Institute of Technology &amp; Science, Gwalior</institute>
+  </student>
+  <difficultyLevels>
+    <level id="easy">
+      <title>Easy Level</title>
+      <numberRange>1 to 20</numberRange>
+      <operations>Addition (+), Subtraction (-)</operations>
+      <pointsPerCorrect>10</pointsPerCorrect>
+    </level>
+    <level id="medium">
+      <title>Medium Level</title>
+      <numberRange>1 to 60</numberRange>
+      <operations>Addition (+), Subtraction (-), Multiplication (×)</operations>
+      <pointsPerCorrect>20</pointsPerCorrect>
+    </level>
+    <level id="hard">
+      <title>Hard Level</title>
+      <numberRange>1 to 150</numberRange>
+      <operations>Addition (+), Subtraction (-), Multiplication (×), Division (÷)</operations>
+      <pointsPerCorrect>30</pointsPerCorrect>
+    </level>
+  </difficultyLevels>
+  <sampleQuestions>
+    <question level="easy" operation="addition">
+      <expression>14 + 9</expression>
+      <answer>23</answer>
+    </question>
+    <question level="medium" operation="multiplication">
+      <expression>16 × 7</expression>
+      <answer>112</answer>
+    </question>
+    <question level="hard" operation="division">
+      <expression>144 ÷ 12</expression>
+      <answer>12</answer>
+    </question>
+  </sampleQuestions>
+</mathPracticeSystem>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formulas &amp; XML | Mathematics Practice Website</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand-area">
+      <span class="brand-title">MathPulse Arithmetic Studio</span>
+      <span class="brand-sub">MITS Gwalior | Web Technology Lab (34261107)</span>
+    </div>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <a href="index.html">Home</a>
+      <a href="practice.html">Practice Arena</a>
+      <a href="progress.html">Score &amp; Progress</a>
+      <a href="resources.html" class="active">Formulas &amp; XML</a>
+      <a href="feedback.html">Feedback</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>Mental Arithmetic Tips &amp; Rules</h1>
+      <ol>
+        <li><strong>Break Down Addition:</strong> Split two-digit numbers into tens and ones (e.g., 47 + 36 = 47 + 30 + 6 = 83).</li>
+        <li><strong>Complement Subtraction:</strong> Count up from the smaller number to the nearest multiple of 10.</li>
+        <li><strong>Distributive Multiplication:</strong> Multiply in parts (e.g., 18 × 7 = (10 × 7) + (8 × 7) = 70 + 56 = 126).</li>
+        <li><strong>Inverse Division Check:</strong> Verify division results using Quotient × Divisor = Dividend.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <div class="controls-bar">
+        <div>
+          <h2>Structured Configuration Data (Well-Formed XML)</h2>
+          <p>Loaded from <code>data/practice_config.xml</code> with DOM parsing validation.</p>
+        </div>
+        <button type="button" id="loadXmlBtn" class="btn">Parse &amp; Verify XML</button>
+      </div>
+
+      <p id="xmlStatus" class="feedback-banner"></p>
+
+      <table id="xmlLevelsTable">
+        <thead>
+          <tr>
+            <th>Level ID</th>
+            <th>Title</th>
+            <th>Number Range</th>
+            <th>Operations</th>
+            <th>Points</th>
+          </tr>
+        </thead>
+        <tbody id="xmlLevelsBody"></tbody>
+      </table>
+
+      <h3 style="margin-top: 1.25rem;">Raw Well-Formed XML Source</h3>
+      <pre id="rawXmlDisplay" class="xml-box"></pre>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Submitted by: Saurav Kumar | Enrolment No.: BTTC2601121 | B.Tech CST Sec-B (I Year, I Sem)</p>
+  </footer>
+
+  <script src="js/resources.js"></script>
+</body>
+</html>
